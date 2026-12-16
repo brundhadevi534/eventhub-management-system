@@ -20,7 +20,11 @@ EventHub is a comprehensive full-stack application for managing and participatin
 
 ## Setup Instructions
 Please refer to the backend and frontend directories for specific setup instructions.
+## Live Demo
 
+🚀 **Deployed Application:** [EventHub – Live Demo](https://eventhub-coral-eta.vercel.app/)
 ## Author
-**Akalya G**
-GitHub: [https://github.com/AkalyaG0829](https://github.com/AkalyaG0829)
+
+**Brundhadevi**
+
+GitHub: [Brundhadevi](https://github.com/brundhadevi534)
